@@ -249,5 +249,7 @@ Staff: counter photos and returns."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
